@@ -1,0 +1,19 @@
+{
+  "name": "@story/client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "check": "bun check"
+  },
+  "dependencies": {
+    "@effect/platform-browser": "4.1.7",
+    "@foldkit/vite-plugin": "0.29.1",
+    "effect": "4.1.7",
+    "foldkit": "0.171.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.0"
+  }
+}
