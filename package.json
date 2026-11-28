@@ -10,8 +10,7 @@
     "dev": "turbo dev",
     "build": "turbo build",
     "check": "turbo run check",
-    "typecheck": "turbo run check",
-    "lint": "turbo run lint"
+    "typecheck": "turbo run check"
   },
   "catalogs": {
     "types": {
