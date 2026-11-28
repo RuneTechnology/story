@@ -5,32 +5,53 @@
     "": {
       "name": "story",
       "dependencies": {
-        "@effect/platform-bun": "4.1.7",
-        "effect": "4.1.7",
+        "@effect/platform-bun": "catalog:core",
+        "effect": "catalog:core",
       },
       "devDependencies": {
-        "@types/bun": "1.4.5",
-        "turbo": "2.11.13",
+        "@types/bun": "catalog:types",
+        "turbo": "catalog:build",
       },
     },
     "src/client": {
       "name": "@story/client",
       "dependencies": {
-        "@effect/platform-browser": "4.1.7",
-        "@foldkit/vite-plugin": "0.29.1",
-        "effect": "4.1.7",
-        "foldkit": "0.171.0",
+        "@effect/platform-browser": "catalog:ui",
+        "@foldkit/vite-plugin": "catalog:ui",
+        "effect": "catalog:core",
+        "foldkit": "catalog:ui",
       },
       "devDependencies": {
-        "vite": "8.4.0",
+        "vite": "catalog:build",
       },
     },
     "src/server": {
       "name": "@story/server",
       "dependencies": {
-        "effect": "4.1.7",
-        "hono": "4.13.23",
+        "effect": "catalog:core",
+        "hono": "catalog:web",
       },
+    },
+  },
+  "catalogs": {
+    "build": {
+      "turbo": "2.11.13",
+      "vite": "8.4.0",
+    },
+    "core": {
+      "@effect/platform-bun": "4.1.7",
+      "effect": "4.1.7",
+    },
+    "types": {
+      "@types/bun": "1.4.5",
+    },
+    "ui": {
+      "@effect/platform-browser": "4.1.7",
+      "@foldkit/vite-plugin": "0.29.1",
+      "foldkit": "0.171.0",
+    },
+    "web": {
+      "hono": "4.13.23",
     },
   },
   "packages": {
